@@ -2,3 +2,4 @@
 - 📫 victor.pariente.gonzalez@gmail.com.
 - 🔗 https://www.linkedin.com/in/victor-pariente/
 - 🌐 https://victor-pariente.dev
+- 🎁 https://amigoregala.com
